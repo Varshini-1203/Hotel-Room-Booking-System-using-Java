@@ -701,6 +701,6 @@ Invalid: "abc" (for days), "Deluxe" (for days)
 ---
 
 **Version:** 1.0  
-**Last Updated:** January 2026  
 **Language:** Java (Swing)  
 **Platform:** Cross-platform (Windows, macOS, Linux)
+**Contact:**[https://github.com/Varshini-1203/Hotel-Room-Booking-System-using-Java]
