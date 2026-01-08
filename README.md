@@ -1,4 +1,4 @@
-# Hotel Room Booking System - Complete Guide
+# Hotel Room Booking System 
 
 A simple Java Swing-based desktop application for managing hotel room bookings with real-time cost calculation.
 
